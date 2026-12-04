@@ -11,8 +11,6 @@ This repository contains the source code for my personal website showcasing my w
 This site features information about:
 - My professional background and skills
 - Selected AI research projects
-- My company focused on spiritual well-being
-- Music compositions
 - Contact information
 
 ## Technologies Used
